@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{--navy:#082f61;--blue:#0757a6;--green:#14833c;--lime:#42c96b;--ink:#142a43;--muted:#5c6d80;--line:#d9e4ed;--mist:#f3f7fa}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--ink);font:15px/1.6 'DM Sans',Arial,sans-serif}a{color:inherit}.wrap{width:min(1180px,calc(100% - 44px));margin:auto}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;z-index:99;background:white;padding:10px}.header{height:84px;position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1320px)/2));gap:25px}.brand img{width:170px;height:67px;object-fit:contain;object-position:left center}.header nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px)}.header nav a{text-decoration:none;font-size:12px;font-weight:700;color:#1b3858;white-space:nowrap}.header nav a:hover{color:var(--green)}.header nav .nav-cta{background:var(--navy);color:white;border-radius:9px;padding:12px 16px}.menu{display:none}.hero{background:linear-gradient(110deg,#eef8ff,#fff 47%,#e3f2ff 70%,#062b57);overflow:hidden;border-bottom:1px solid var(--line)}.hero-inner{width:min(1240px,calc(100% - 44px));min-height:410px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center}.hero-copy{padding:48px 0;position:relative;z-index:2}.eyebrow{font-size:10px;letter-spacing:.15em;font-weight:800;color:#9a631e;margin:0 0 15px}.hero .eyebrow{display:flex;align-items:center;gap:9px}.eyebrow i{width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 5px #42c96b22}h1,h2,h3{font-family:Manrope,'DM Sans',sans-serif;line-height:1.14;letter-spacing:-.035em}h1{font-size:clamp(38px,4.3vw,59px);color:var(--navy);margin:0 0 18px;font-weight:800}h1 em,.intro h2 em,.access h2 em,.collab h2 em{color:var(--green);font-style:normal}.lede{font-size:19px;line-height:1.4;font-weight:700;color:#164e8d;max-width:550px;margin:0 0 14px}.muted{font-size:13px;color:#526b83;max-width:510px;margin-bottom:23px}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:11px;padding:12px 17px;font-size:12px;font-weight:800;transition:transform .18s,box-shadow .18s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #082f6120}.primary{background:var(--navy);color:white}.primary:hover{background:var(--blue)}.secondary{background:white;color:var(--navy);border:1px solid #aac4de}.micro{margin:22px 0 0;font-size:10px;font-weight:800;letter-spacing:.14em;color:#56718a}.globe-wrap{height:390px;position:relative;display:grid;place-items:center}.globe{width:min(320px,70%);aspect-ratio:1;border:1px solid #8bd2fa;border-radius:50%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 35% 28%,#6cc8f2,#1476ba 29%,#074277 66%,#04274d);box-shadow:inset -28px -18px 50px #00152c99,inset 18px 10px 30px #ffffff44,0 0 55px #1e92e233}.globe:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.5%,#b1e0ff44 50%,transparent 50.5%),linear-gradient(0deg,transparent 49.5%,#b1e0ff33 50%,transparent 50.5%)}.globe:after{content:'';position:absolute;inset:8% 22%;border:1px solid #c6ecff66;border-radius:50%}.lat{position:absolute;inset:30% 0;border-block:1px solid #c6ecff55;border-radius:50%}.lon{position:absolute;inset:0 28%;border:1px solid #c6ecff55;border-radius:50%}.africa{position:absolute;z-index:2;left:41%;top:30%;width:29%;height:46%;display:grid;place-items:center;background:linear-gradient(140deg,#8be36c,#21934b 60%,#0c663a);clip-path:polygon(22% 0,61% 3%,72% 18%,91% 22%,82% 36%,72% 43%,77% 57%,62% 70%,54% 100%,42% 85%,36% 68%,24% 54%,12% 41%,0 23%);color:#fff9;font-size:8px;font-weight:800;writing-mode:vertical-rl}.orbit{position:absolute;width:105%;height:35%;border:2px solid #42c96bbb;border-radius:50%;transform:rotate(-25deg);z-index:3;pointer-events:none}.orbit.two{width:115%;height:48%;border-color:#b9eaff99;transform:rotate(20deg)}.dot{position:absolute;z-index:4;width:9px;height:9px;border-radius:50%;background:#c9ffb4;border:2px solid white;box-shadow:0 0 14px #8effaa}.d1{left:25%;top:25%}.d2{left:67%;top:22%}.d3{left:78%;top:62%}.d4{left:32%;top:74%}.globe-caption{position:absolute;right:0;bottom:34px;color:var(--navy);font-size:11px;letter-spacing:.12em;font-weight:700;line-height:1.7}.globe-caption strong{font-size:15px;color:var(--green)}.globe-caption span{display:block;width:100px;height:4px;background:var(--lime);border-radius:100%;transform:rotate(-8deg);margin-top:7px}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-top:25px;padding-bottom:48px}.feature{display:grid;grid-template-columns:48px 1fr;gap:13px;border:1px solid #d9e6f0;border-radius:15px;padding:20px 16px;background:linear-gradient(145deg,#fff,#f8fbfd);box-shadow:0 5px 18px #082f6108;transition:.2s}.feature:hover{transform:translateY(-3px);box-shadow:0 16px 35px #082f6112}.symbol{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:white;font-size:28px;font-weight:700}.blue{background:linear-gradient(140deg,#176db0,var(--navy))}.green{background:linear-gradient(140deg,#25a74e,#08662e)}.feature small{font-size:8px;letter-spacing:.14em;font-weight:800;color:#a16c2a}.feature h2{font-size:16px;color:var(--navy);margin:5px 0 8px;letter-spacing:-.02em}.feature p{font-size:12px;line-height:1.5;color:#5a6b7c;margin:0 0 12px}.feature a{font-size:11px;font-weight:800;color:var(--green);text-decoration:none}.feature a:hover{text-decoration:underline}.feature label{display:block;font-size:9px;color:#5c6d80;margin-bottom:9px}.intro{display:grid;grid-template-columns:.9fr 1fr;gap:55px;align-items:center;padding-bottom:68px}.visual{min-height:265px;position:relative;overflow:hidden;border-radius:18px;background:radial-gradient(circle at 75% 25%,#38a3e866,transparent 35%),repeating-linear-gradient(135deg,transparent 0 29px,#ffffff0a 30px 31px),linear-gradient(130deg,#052b54,#0c5b92 57%,#158c54);padding:32px;color:white;display:flex;flex-direction:column;justify-content:center}.visual:after{content:'';position:absolute;width:310px;height:310px;border:1px solid #ffffff40;border-radius:50%;right:-100px;top:-70px;box-shadow:0 0 0 26px #ffffff09,0 0 0 56px #ffffff08}.visual span,.visual small{font-size:8px;letter-spacing:.16em;font-weight:800;color:#a6f3b4}.visual h2{font-size:28px;margin:20px 0}.visual i{width:62px;height:4px;background:var(--lime);border-radius:4px;margin-bottom:18px}.visual small{color:#d2e6f6}.intro h2,.collab h2,.access h2{font-size:clamp(28px,3vw,39px);color:var(--navy);margin:0 0 17px}.intro p:not(.eyebrow),.collab p:not(.eyebrow),.access-inner>div>p:not(.eyebrow){font-size:13px;color:#586d82;margin:0 0 15px}.intro .btn{margin-top:7px}.access{background:linear-gradient(115deg,#f2f8fc,#fff 53%,#eff9f1);padding:65px 0 70px;border-block:1px solid #e2ebf1}.access-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}.access-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.access-cards article{background:#fff;border:1px solid #dce6ed;border-radius:15px;padding:22px;box-shadow:0 8px 25px #082f610a}.access-cards article.controlled{border-color:#8dcda0;box-shadow:0 10px 30px #14833c12}.access-cards small{font-size:8px;letter-spacing:.1em;font-weight:800;color:var(--blue)}.access-cards .controlled small{color:var(--green)}.access-cards h3{font-size:19px;color:var(--navy);margin:15px 0 9px}.access-cards p,.access-cards li{font-size:11px;color:#607286}.access-cards ul{padding-left:17px;margin-bottom:0}.access-cards li{margin:7px 0}.collab{display:grid;grid-template-columns:1fr 1fr;gap:65px;padding-top:72px;padding-bottom:72px;align-items:center}.collab .btn{margin-top:8px}.people{border-left:1px solid #cbdce8;padding-left:35px}.people h3{font-size:20px;color:var(--navy)}.people ul{list-style:none;padding:0}.people li{font-size:12px;color:#425b72;margin:13px 0;padding-left:27px;position:relative}.people li:before{content:'✓';position:absolute;left:0;top:0;width:19px;height:19px;border-radius:50%;display:grid;place-items:center;background:#e6f7e9;color:var(--green);font-weight:900}.contact{background:linear-gradient(105deg,#062c56,#084c80 62%,#0b693d);color:white;padding:42px 0}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.contact .eyebrow{color:#9de5ad}.contact h2{font-size:clamp(24px,3vw,34px);max-width:730px;margin:0 0 10px}.contact p:not(.eyebrow){font-size:12px;color:#d4e3f0;margin:0}.light{background:white;color:var(--navy);white-space:nowrap}.note{padding-top:20px;padding-bottom:20px;display:grid;grid-template-columns:135px 1fr;gap:18px;border-bottom:1px solid var(--line)}.note strong{font-size:10px;color:#8d622d;text-transform:uppercase;letter-spacing:.1em}.note p{font-size:10px;line-height:1.7;color:#718194;margin:0}footer{background:#f5f8fa}.footer{display:grid;grid-template-columns:2fr 1fr 1fr;gap:45px;padding-top:33px;padding-bottom:30px}.footer img{width:150px;height:62px;object-fit:contain;object-position:left}.footer p{max-width:280px;font-size:10px;color:#627589}.footer>div:not(:first-child){display:flex;flex-direction:column;gap:8px}.footer b{font-size:12px;color:var(--navy)}.footer a{font-size:11px;color:#607286;text-decoration:none}.footer a:hover{color:var(--green)}.foot-bottom{background:#062b54;color:#d5e4ef;font-size:10px}.foot-bottom .wrap{display:flex;justify-content:space-between;gap:15px;padding-top:13px;padding-bottom:13px}
+@media(max-width:1050px){.header nav{gap:12px}.header nav a{font-size:10px}.brand img{width:145px}.features{grid-template-columns:repeat(2,1fr)}.access-inner{gap:30px}.intro{gap:32px}}
+@media(max-width:760px){.wrap{width:calc(100% - 34px)}.header{height:72px;padding:0 17px}.brand img{width:132px;height:58px}.menu{display:block;background:white;border:1px solid var(--line);border-radius:8px;color:var(--navy);font-size:22px;padding:5px 10px}.header nav{display:none;position:absolute;top:71px;left:0;right:0;padding:12px 18px 18px;background:white;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #082f6114;align-items:stretch}.header nav.open{display:flex;flex-direction:column}.header nav a{font-size:14px;padding:10px 8px}.header nav .nav-cta{text-align:center}.hero-inner{width:calc(100% - 34px);display:flex;flex-direction:column;align-items:stretch}.hero-copy{padding:38px 0 12px}.hero h1{font-size:clamp(36px,10vw,50px)}.lede{font-size:17px}.muted{font-size:12px}.hero .btn{font-size:11px;padding:11px 13px}.globe-wrap{height:255px;margin-bottom:14px}.globe{width:205px}.globe-caption{right:0;bottom:13px;font-size:9px}.globe-caption strong{font-size:12px}.globe-caption span{width:75px}.features{grid-template-columns:1fr;padding-top:16px;padding-bottom:42px;gap:11px}.feature{padding:18px 16px}.feature h2{font-size:17px}.feature p{font-size:12px}.intro,.access-inner,.collab{grid-template-columns:1fr;gap:26px}.intro{padding-bottom:48px}.visual{min-height:220px}.visual h2{font-size:26px}.access{padding:47px 0}.access-cards{grid-template-columns:1fr}.collab{padding-top:48px;padding-bottom:48px}.people{padding-left:19px}.contact-inner{align-items:flex-start;flex-direction:column}.contact{padding:34px 0}.note{grid-template-columns:1fr;gap:5px}.footer{grid-template-columns:1fr 1fr;gap:25px}.footer>div:first-child{grid-column:1/-1}.foot-bottom .wrap{flex-direction:column;gap:5px}}
+@media(max-width:390px){.actions{flex-direction:column;align-items:stretch}.btn{width:100%}.feature{grid-template-columns:42px 1fr;gap:11px}.symbol{width:42px;height:42px}.footer{grid-template-columns:1fr}.footer>div:first-child{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+
+/* Keep the complete official logo visible, including the outline of Africa. */
+.header { min-height: 116px; height: auto; }
+.brand { flex: 0 0 auto; display: inline-flex; align-items: center; }
+.brand img { display: block; width: 178px; height: 108px; object-fit: contain; object-position: center; }
+.footer img { width: 178px; height: 108px; object-fit: contain; object-position: left center; }
+@media(max-width:1050px) {
+  .header { gap: 14px; padding-inline: 20px; }
+  .brand img { width: 158px; height: 96px; }
+}
+@media(max-width:760px) {
+  .header { min-height: 100px; height: auto; padding: 5px 17px; }
+  .brand img { width: 145px; height: 88px; }
+  .header nav { top: 99px; }
+  .footer img { width: 160px; height: 98px; }
+}
+
+/* Use a recognizable Africa silhouette instead of an abstract map mark */
+.globe .africa{position:absolute;z-index:2;left:34%;top:19%;width:39%;height:64%;display:block;overflow:visible;background:none;clip-path:none;color:transparent;writing-mode:initial;filter:drop-shadow(0 2px 4px #00152c66)}
+.globe .africa .africa-land{fill:#f7fbff;fill-opacity:.92;stroke:#0873bd;stroke-width:2.4;stroke-linejoin:round}
+.globe .africa .madagascar{fill:#168a45;stroke:#0873bd;stroke-width:1.8}
+
+/* Subtle Africa silhouette in the Hub knowledge visual, matching the official AHA logo contour. */
+.visual{isolation:isolate}.visual-africa{position:absolute;width:105px;height:145px;right:34px;top:50%;transform:translateY(-50%);z-index:-0;opacity:.19;pointer-events:none}.visual-africa path{fill:#d9f4ff;stroke:#7ee6a0;stroke-width:2;stroke-linejoin:round}.visual span,.visual h2,.visual i,.visual small{position:relative;z-index:1}.visual h2{color:#eaf5ff}.visual h2 em{color:#42c96b}
+
+/* AHA v0.4 globe art shared with the main website */
+.globe{border:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+.globe:before,.globe:after,.globe .lat,.globe .lon{display:none!important}
+.aha-globe-art{display:block;width:100%;height:100%;overflow:visible}
+.aha-globe-art .africa-land{fill:#d9f3f5;stroke:#f4ffff;stroke-width:2.5;stroke-linejoin:round;filter:drop-shadow(0 3px 4px #06375c88)}
+.orbit-continent{fill:#bce9ed;opacity:.78;stroke:#e5fbff;stroke-width:1.4;transform-box:fill-box;transform-origin:center;animation:continentDrift 18s ease-in-out infinite alternate}
+.continent-asia{animation-delay:-5s}.continent-americas{animation-delay:-10s}.continent-australia{animation-delay:-14s}
+.connection-arcs path{stroke:#b9f5dd;stroke-width:2;stroke-dasharray:3 12;opacity:.9;animation:signalFlow 8s linear infinite}
+.connection-arcs path:nth-child(2){animation-delay:-2s}.connection-arcs path:nth-child(3){animation-delay:-4s}
+.sparkles circle{fill:#eafff7;stroke:#45d49a;stroke-width:2;filter:url(#softGlow);animation:sparkle 2.8s ease-in-out infinite alternate}
+.sparkles circle:nth-child(2){animation-delay:.6s}.sparkles circle:nth-child(3){animation-delay:1.2s}
+@keyframes continentDrift{from{transform:translate(-4px,3px) rotate(-3deg)}to{transform:translate(5px,-4px) rotate(4deg)}}
+@keyframes signalFlow{to{stroke-dashoffset:-120}}
+@keyframes sparkle{from{opacity:.35;transform:scale(.75)}to{opacity:1;transform:scale(1.35)}}
+@media(prefers-reduced-motion:reduce){.orbit-continent,.connection-arcs path,.sparkles circle{animation:none!important}}
+/* Deep navy footer with transparent full-colour AHA logo */
+footer,.site-footer,.foot-bottom{background:#091d33!important;color:#d9e6f2!important}
+.footer{background:#091d33!important}
+.footer img,.site-footer img{background:transparent!important;mix-blend-mode:normal!important}
+.footer p,.footer a{color:#c5d5e5}
+
+/* Global knowledge card: readable copy with a subtle Africa-centred globe tucked into the circular motif */
+.visual{overflow:hidden}
+.visual .visual-globe{position:absolute;width:230px;height:230px;right:-34px;top:50%;transform:translateY(-50%);opacity:.48;z-index:0;pointer-events:none}
+.visual h2{color:#f2f7ff!important;text-shadow:0 1px 2px #06244355}
+.visual h2 em{color:#e0b96e!important}
+.visual span,.visual i,.visual small{position:relative;z-index:1}
+@media(max-width:700px){.visual .visual-globe{width:190px;height:190px;right:-65px;opacity:.36}}
+
+
+/* v0.5 review fixes: large, unobstructed Africa-centred globe and moving orbital connections */
+.globe-wrap{height:500px;min-height:500px;overflow:visible;isolation:isolate}
+.globe-wrap .globe{width:min(410px,78vw);max-width:none;overflow:hidden;z-index:2}
+.globe-wrap .aha-globe-art{display:block;width:100%;height:100%;position:relative;z-index:1}
+.globe-wrap .africa-land{fill:#e3f7f8;stroke:#f7ffff;stroke-width:3;stroke-linejoin:round;opacity:1;filter:drop-shadow(0 3px 5px #06375c88)}
+.globe-wrap>.orbit{width:min(560px,95vw);height:170px;z-index:4;animation:ahaHubOrbitA 16s linear infinite}
+.globe-wrap>.orbit.two{width:min(520px,90vw);height:150px;animation:ahaHubOrbitB 20s linear infinite}
+@keyframes ahaHubOrbitA{from{transform:rotate(-25deg)}to{transform:rotate(335deg)}}
+@keyframes ahaHubOrbitB{from{transform:rotate(20deg)}to{transform:rotate(-340deg)}}
+.header nav .portal-link{border:1px solid #c8a66c;border-radius:7px;padding:10px 13px;font-weight:800;color:#173452}
+.header nav .portal-link:hover{background:#f7f1e6}
+@media(max-width:760px){.globe-wrap{height:390px;min-height:390px}.globe-wrap .globe{width:min(330px,82vw)}.globe-wrap>.orbit{width:115vw;height:120px}.globe-wrap>.orbit.two{width:108vw;height:105px}}
+@media(prefers-reduced-motion:reduce){.globe-wrap>.orbit{animation:none!important}}
+
+/* v0.7 shared Africa-centred globe inside Global Knowledge visual */
+.visual{position:relative;isolation:isolate;overflow:hidden}.visual .visual-globe-art{position:absolute;right:-22px;top:50%;width:min(52%,260px);height:auto;transform:translateY(-50%);z-index:0;opacity:.58;pointer-events:none}.visual .visual-globe-art .africa-land{fill:#d9f3f5;stroke:#f4ffff;stroke-width:2.5}.visual .visual-globe-art .orbit-continent{opacity:.72}.visual h2,.visual span,.visual small,.visual i{position:relative;z-index:2}
+
+/* v0.7 globe rotation: the world layer slowly turns while connection trails flow */
+.aha-globe-art{perspective:900px}
+.aha-globe-art .rotating-world{transform-box:view-box;transform-origin:260px 260px;transform-style:preserve-3d;animation:ahaWorldTurn 34s ease-in-out infinite}
+@keyframes ahaWorldTurn{0%,100%{transform:rotateY(0deg) scaleX(1)}45%{transform:rotateY(165deg) scaleX(.22)}50%{transform:rotateY(180deg) scaleX(.08)}55%{transform:rotateY(195deg) scaleX(.22)} }
+.aha-globe-art .orbit-continent{fill:#b8d9e6;fill-opacity:.34;stroke:#ccecf5;stroke-opacity:.5;stroke-width:1.4;filter:drop-shadow(0 1px 3px #001c3b55)}
+.aha-globe-art .africa-land{fill:#d9f3f5;stroke:#f4ffff;stroke-width:2.5;filter:drop-shadow(0 3px 5px #06375c99)}
+.aha-globe-art .madagascar{fill:#d9f3f5;stroke:#f4ffff;stroke-width:1.8;filter:drop-shadow(0 2px 4px #06375c99)}
+.aha-globe-art .connection-arcs path{stroke:#b9f5dd;stroke-width:2.2;stroke-dasharray:2 9;opacity:.96;filter:drop-shadow(0 0 4px #8df5d1);animation:signalFlow 7s linear infinite}
+.aha-globe-art .sparkles circle{fill:#eafff7;stroke:#45d49a;stroke-width:2.2;filter:url(#softGlow);animation:sparkle 2s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){.aha-globe-art .rotating-world,.aha-globe-art .connection-arcs path,.aha-globe-art .sparkles circle{animation:none!important}}
+
+/* v0.8 globe: continents softly lit, Africa and Madagascar highlighted; horizontal front/back rotation */
+.aha-globe-art .orbit-continent{fill:#b9dce8!important;opacity:.38!important;stroke:#d7f4fa!important;stroke-opacity:.55!important}.aha-globe-art .africa-land,.aha-globe-art .madagascar{fill:#d9f3f5!important;stroke:#f5ffff!important}.aha-globe-art .connection-arcs path{stroke:#b9f5dd!important;stroke-width:2.2!important;filter:drop-shadow(0 0 4px #8df5d1)}
+/* v0.9: rotate the whole world-map layer across the fixed spherical face. */
+.aha-globe-art .rotating-world{animation:none!important;transform:none!important}
+.aha-globe-art .world-track{animation:ahaWholeWorldTurn 44s linear infinite;will-change:transform}
+@keyframes ahaWholeWorldTurn{from{transform:translateX(0)}to{transform:translateX(-520px)}}
+.access-card-link{display:block;color:inherit;text-decoration:none;transition:transform .22s ease,box-shadow .22s ease;border-radius:4px}
+.access-card-link:hover{transform:translateY(-5px);box-shadow:0 14px 34px #102b451c}
+.access-card-link:focus-visible{outline:3px solid #d6b16e;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.aha-globe-art .world-track{animation:none!important}}
+
+/* v1.0: same live 3D Earth used on the main AHA website. */
+.globe-wrap .globe{position:relative;overflow:hidden!important;border:0!important;border-radius:50%;background:radial-gradient(circle at 50% 45%,#1268a2 0%,#07345f 72%,#031d3b 100%)!important;box-shadow:0 0 34px #45b9f055,inset -18px -12px 35px #001a39aa!important;isolation:isolate}
+.globe-wrap .aha-earth-canvas{display:block;width:100%;height:100%;position:relative;z-index:2}
+.globe-wrap .aha-globe-fallback{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;color:#d9f3ff;font-size:12px}
+.visual .visual-globe-art{display:none!important}
+/* The Global Knowledge inset uses the identical live 3D Earth renderer. */
+.visual .visual-globe-art.aha-earth-mini{display:block!important;width:230px;height:230px;position:absolute;right:-34px;top:50%;transform:translateY(-50%);opacity:.82;z-index:1;pointer-events:none;overflow:hidden;border-radius:50%;background:radial-gradient(circle at 50% 45%,#1268a2 0%,#07345f 72%,#031d3b 100%);box-shadow:0 0 24px #45b9f055}
+.visual .aha-earth-mini .aha-earth-canvas{width:100%;height:100%;display:block}
+@media(max-width:700px){.visual .visual-globe-art.aha-earth-mini{width:190px;height:190px;right:-65px;opacity:.72}}

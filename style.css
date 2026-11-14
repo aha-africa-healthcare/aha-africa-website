@@ -172,3 +172,128 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
   .trust-strip { justify-content: flex-start; gap: 18px; font-size: 9px; }
   .site-footer { align-items: flex-start; flex-direction: column; }
 }
+
+
+/* Official AHA logo: preserve the full mark and keep the Africa map visible. */
+.site-header { min-height: 116px; }
+.brand-logo { flex: 0 0 auto; display: inline-flex; align-items: center; }
+.brand-logo img { display: block; width: 178px; height: 108px; object-fit: contain; object-position: center; }
+.footer-brand.brand-logo img { width: 168px; height: 102px; }
+.site-header .navigation { flex-wrap: wrap; justify-content: flex-end; }
+.contact-note { max-width: 560px; font-size: 12px; color: #d5dde6; margin-top: 18px; }
+@media (max-width: 1050px) {
+  .site-header { gap: 16px; padding-inline: 4%; }
+  .brand-logo img { width: 150px; height: 92px; }
+  .navigation { gap: 14px; }
+}
+@media (max-width: 760px) {
+  .site-header { min-height: 98px; padding: 7px 17px; }
+  .brand-logo img { width: 145px; height: 88px; }
+  .navigation { top: 98px; }
+  .footer-brand.brand-logo img { width: 155px; height: 94px; }
+}
+
+/* Clear, recognizable Africa silhouette on the main global-connectivity globe */
+.africa-map{position:absolute;z-index:2;left:34%;top:19%;width:39%;height:64%;overflow:visible;filter:drop-shadow(0 2px 4px #001c3766)}
+.africa-map .africa-land{fill:#f7fbff;fill-opacity:.92;stroke:#0873bd;stroke-width:2.4;stroke-linejoin:round}
+.africa-map .madagascar{fill:#168a45;stroke:#0873bd;stroke-width:1.8}
+.africa-map .africa-land{filter:drop-shadow(0 1px 2px #00152c55)}
+
+/* AHA v0.4 globe art: clean Africa-centred globe, no latitude/longitude grid */
+.globe{border:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+.globe-line,.globe-equator{display:none!important}
+.aha-globe-art{display:block;width:100%;height:100%;overflow:visible}
+.aha-globe-art .africa-land{fill:#d9f3f5;stroke:#f4ffff;stroke-width:2.5;stroke-linejoin:round;filter:drop-shadow(0 3px 4px #06375c88)}
+.orbit-continent{fill:#bce9ed;opacity:.78;stroke:#e5fbff;stroke-width:1.4;transform-box:fill-box;transform-origin:center;animation:continentDrift 18s ease-in-out infinite alternate}
+.continent-asia{animation-delay:-5s}.continent-americas{animation-delay:-10s}.continent-australia{animation-delay:-14s}
+.connection-arcs path{stroke:#b9f5dd;stroke-width:2;stroke-dasharray:3 12;opacity:.9;animation:signalFlow 8s linear infinite}
+.connection-arcs path:nth-child(2){animation-delay:-2s}.connection-arcs path:nth-child(3){animation-delay:-4s}
+.sparkles circle{fill:#eafff7;stroke:#45d49a;stroke-width:2;filter:url(#softGlow);animation:sparkle 2.8s ease-in-out infinite alternate}
+.sparkles circle:nth-child(2){animation-delay:.6s}.sparkles circle:nth-child(3){animation-delay:1.2s}
+@keyframes continentDrift{from{transform:translate(-4px,3px) rotate(-3deg)}to{transform:translate(5px,-4px) rotate(4deg)}}
+@keyframes signalFlow{to{stroke-dashoffset:-120}}
+@keyframes sparkle{from{opacity:.35;transform:scale(.75)}to{opacity:1;transform:scale(1.35)}}
+@media(prefers-reduced-motion:reduce){.orbit-continent,.connection-arcs path,.sparkles circle{animation:none!important}}
+
+
+/* v0.5 review fixes: restore large hero globe, keep Africa visible, animate global routes */
+.network-visual{min-height:520px;overflow:visible;isolation:isolate}
+.network-visual .globe{width:min(440px,76vw);max-width:none;overflow:hidden;z-index:2}
+.network-visual .aha-globe-art{display:block;width:100%;height:100%;overflow:visible;position:relative;z-index:1}
+.network-visual .africa-land{fill:#e3f7f8;stroke:#f7ffff;stroke-width:3;stroke-linejoin:round;opacity:1;filter:drop-shadow(0 3px 5px #06375c88)}
+.network-visual .orbit{width:min(590px,94vw);height:180px;z-index:4;pointer-events:none;animation:ahaOrbitA 16s linear infinite}
+.network-visual .orbit-two{width:min(540px,88vw);height:155px;animation:ahaOrbitB 20s linear infinite}
+@keyframes ahaOrbitA{from{transform:rotate(-30deg)}to{transform:rotate(330deg)}}
+@keyframes ahaOrbitB{from{transform:rotate(55deg)}to{transform:rotate(-305deg)}}
+.navigation .nav-portal{border:1px solid #c8a66c;color:#173452;padding:11px 14px;border-radius:7px;font-weight:800}
+.navigation .nav-portal:hover{background:#f7f1e6;color:#0b2b4c}
+@media(max-width:760px){.network-visual{min-height:410px}.network-visual .globe{width:min(350px,82vw)}.network-visual .orbit{width:115vw;height:125px}.network-visual .orbit-two{width:105vw;height:110px}}
+@media(prefers-reduced-motion:reduce){.network-visual .orbit,.network-visual .orbit-two{animation:none!important}}
+
+/* v0.7 — service discovery cards and service detail pages */
+.service-card-link{display:block;text-decoration:none;color:inherit;transition:transform .25s ease,box-shadow .25s ease;min-height:0;padding:18px;background:#f8f7f3}
+.service-card-link:hover{transform:translateY(-5px);box-shadow:0 16px 35px #142b461c;position:relative;z-index:2}
+.service-photo{height:172px;position:relative;overflow:hidden;margin:14px 0 18px;background:#dbe4e8}
+.service-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.service-card-link:hover .service-photo img{transform:scale(1.045)}
+.service-photo span{position:absolute;left:12px;bottom:12px;padding:7px 10px;background:#142b46e8;color:#fff;font-size:9px;letter-spacing:.12em}
+.service-card-link h3{margin:0 0 9px}.service-card-link p{min-height:54px}.service-card-cta{display:inline-block;margin-top:10px;color:#087b63;font-size:11px;font-weight:700}
+.service-detail-hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:570px;background:#142b46;color:#fff}
+.service-detail-copy{padding:clamp(42px,7vw,100px) clamp(28px,8vw,120px);align-self:center}.service-detail-copy h1{font:clamp(42px,5vw,68px)/1.08 Georgia,serif;margin:18px 0;color:#fff}.service-detail-copy>p:not(.eyebrow){max-width:620px;color:#d7e1ec;line-height:1.8}.service-detail-copy .eyebrow{color:#d6b16e}.service-detail-number{font-size:10px;letter-spacing:.16em;color:#7ed0bb!important}.service-detail-photo{min-height:420px;overflow:hidden}.service-detail-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.service-detail-content{display:grid;grid-template-columns:.85fr 1.15fr;gap:8vw;padding:100px max(7vw,28px);background:#f3f1eb}.service-detail-content h2,.service-detail-next h2{font:clamp(32px,4vw,48px)/1.15 Georgia,serif;color:#142b46}.service-detail-content h2 em{color:#13814c}.service-detail-content p{color:#607286;line-height:1.8}.service-offer{background:#fff;padding:38px 42px;border:1px solid #dce2e5}.service-offer .eyebrow{color:#a8752c;font-weight:700;letter-spacing:.14em}.service-offer ul{padding-left:20px;color:#243d56;line-height:2}.service-offer li::marker{color:#168a62}.service-scope-note{font-size:11px;border-top:1px solid #e4e8eb;padding-top:18px;margin-top:22px}.service-detail-next{padding:76px 8vw;background:#0c3456;color:#fff}.service-detail-next h2{color:#fff;max-width:760px}.service-detail-next>p:not(.eyebrow){color:#d4e0e9;max-width:600px}.service-detail-next .eyebrow{color:#d6b16e}
+@media(max-width:800px){.service-grid{grid-template-columns:repeat(2,1fr)}.service-detail-hero{grid-template-columns:1fr}.service-detail-copy{padding:48px 26px}.service-detail-photo{min-height:270px;max-height:340px}.service-detail-content{grid-template-columns:1fr;padding:60px 26px;gap:28px}}
+@media(max-width:520px){.service-grid{grid-template-columns:1fr}.service-photo{height:190px}.service-detail-copy h1{font-size:42px}.service-offer{padding:28px 22px}}
+
+/* v0.7 globe rotation: the world layer slowly turns while connection trails flow */
+.aha-globe-art{perspective:900px}
+.aha-globe-art .rotating-world{transform-box:view-box;transform-origin:260px 260px;transform-style:preserve-3d;animation:ahaWorldTurn 34s ease-in-out infinite}
+@keyframes ahaWorldTurn{0%,100%{transform:rotateY(0deg) scaleX(1)}45%{transform:rotateY(165deg) scaleX(.22)}50%{transform:rotateY(180deg) scaleX(.08)}55%{transform:rotateY(195deg) scaleX(.22)} }
+.aha-globe-art .orbit-continent{fill:#b8d9e6;fill-opacity:.34;stroke:#ccecf5;stroke-opacity:.5;stroke-width:1.4;filter:drop-shadow(0 1px 3px #001c3b55)}
+.aha-globe-art .africa-land{fill:#d9f3f5;stroke:#f4ffff;stroke-width:2.5;filter:drop-shadow(0 3px 5px #06375c99)}
+.aha-globe-art .madagascar{fill:#d9f3f5;stroke:#f4ffff;stroke-width:1.8;filter:drop-shadow(0 2px 4px #06375c99)}
+.aha-globe-art .connection-arcs path{stroke:#b9f5dd;stroke-width:2.2;stroke-dasharray:2 9;opacity:.96;filter:drop-shadow(0 0 4px #8df5d1);animation:signalFlow 7s linear infinite}
+.aha-globe-art .sparkles circle{fill:#eafff7;stroke:#45d49a;stroke-width:2.2;filter:url(#softGlow);animation:sparkle 2s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){.aha-globe-art .rotating-world,.aha-globe-art .connection-arcs path,.aha-globe-art .sparkles circle{animation:none!important}}
+
+/* v0.8 globe: continents softly lit, Africa and Madagascar highlighted; horizontal front/back rotation */
+.aha-globe-art .orbit-continent{fill:#b9dce8!important;opacity:.38!important;stroke:#d7f4fa!important;stroke-opacity:.55!important}.aha-globe-art .africa-land,.aha-globe-art .madagascar{fill:#d9f3f5!important;stroke:#f5ffff!important}.aha-globe-art .connection-arcs path{stroke:#b9f5dd!important;stroke-width:2.2!important;filter:drop-shadow(0 0 4px #8df5d1)}
+
+/* v0.8 footer website links */
+.site-footer .footer-websites{display:flex;flex-direction:column;gap:7px;min-width:175px}.site-footer .footer-websites strong{font-size:9px;letter-spacing:.14em;color:#d9e6f2}.site-footer .footer-websites a{font-size:10px;color:#c5d5e5;text-decoration:none}.site-footer .footer-websites a:hover{color:#8fe0b0}
+@media(max-width:760px){.site-footer .footer-websites{width:100%}}
+/* v0.9: true globe motion — the spherical shell stays fixed while the complete map track moves. */
+.aha-globe-art .rotating-world{animation:none!important;transform:none!important}
+.aha-globe-art .world-track{animation:ahaWholeWorldTurn 44s linear infinite;will-change:transform}
+@keyframes ahaWholeWorldTurn{from{transform:translateX(0)}to{transform:translateX(-520px)}}
+@media(prefers-reduced-motion:reduce){.aha-globe-art .world-track{animation:none!important}}
+
+/* v1.0: genuine 3D Earth sphere, textured and rotating as one object. */
+.network-visual .globe,.globe-wrap .globe{position:relative;overflow:hidden!important;border:0!important;background:radial-gradient(circle at 50% 45%,#1268a2 0%,#07345f 72%,#031d3b 100%)!important;border-radius:50%;isolation:isolate;box-shadow:0 0 34px #45b9f055, inset -18px -12px 35px #001a39aa!important}
+.aha-earth-canvas{display:block;width:100%;height:100%;position:relative;z-index:2;outline:none}
+.aha-globe-fallback{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;color:#d9f3ff;font-size:12px}
+.network-visual .globe{width:min(440px,76vw);height:auto;aspect-ratio:1;}
+@media(max-width:760px){.network-visual .globe{width:min(350px,82vw)}}
+
+
+/* v1.1 review: corporate global-market orbit on the main website. */
+.network-visual{min-height:540px}
+.network-visual .globe{width:min(410px,70vw);filter:saturate(.78);box-shadow:0 10px 36px #0b2b4c24,inset -14px -10px 26px #07152744!important}
+.network-visual .aha-globe-art .africa-land{fill:#cfe5df!important;stroke:#f4faf7!important;filter:drop-shadow(0 2px 3px #06375c44)!important}
+.network-visual .aha-globe-art .orbit-continent{fill:#b7d0d8!important;opacity:.55!important;stroke:#e2edf0!important;stroke-opacity:.6!important;filter:none!important}
+.network-visual .aha-globe-art .connection-arcs path{stroke:#d7bd83!important;stroke-width:1.55!important;stroke-dasharray:2 15!important;opacity:.72!important;filter:none!important;animation-duration:13s!important}
+.network-visual .aha-globe-art .sparkles circle{fill:#f6e6bd!important;stroke:#c8a66c!important;stroke-width:1.2!important;filter:none!important;animation-duration:4.8s!important}
+.network-visual .orbit{border-color:#c8a66c44!important;animation-duration:34s!important}
+.network-visual .orbit-two{animation-duration:40s!important}
+.network-visual .node{z-index:5;max-width:190px;padding:8px 11px;border:1px solid #d9e1e7;background:#ffffffed;color:#173452;border-radius:5px;box-shadow:0 4px 14px #102b4412;font-size:8px;letter-spacing:.7px;font-weight:700;white-space:nowrap}
+.network-visual .node i{background:#c8a66c;box-shadow:0 0 0 3px #c8a66c22}
+.network-visual .node-north-america{top:5%;left:1%}
+.network-visual .node-europe{top:20%;right:-1%}
+.network-visual .node-asia{top:48%;right:-4%}
+.network-visual .node-russia{top:4%;right:19%}
+.network-visual .node-australia{bottom:7%;right:5%}
+.network-visual .node-africa{bottom:9%;left:2%}
+.network-visual .node-global{bottom:27%;left:-3%}
+@media(max-width:760px){.network-visual{min-height:470px}.network-visual .globe{width:min(330px,78vw)}.network-visual .node{font-size:7px;padding:6px 7px;white-space:normal;max-width:130px}.network-visual .node-north-america{top:0;left:0}.network-visual .node-europe{top:15%;right:0}.network-visual .node-asia{top:46%;right:-2%}.network-visual .node-russia{top:0;right:12%}.network-visual .node-australia{bottom:0;right:0}.network-visual .node-africa{bottom:0;left:0}.network-visual .node-global{bottom:25%;left:-2%}}
+@media(prefers-reduced-motion:reduce){.network-visual .orbit,.network-visual .orbit-two{animation:none!important}}
+
+.skip-link{position:fixed;top:8px;left:8px;transform:translateY(-180%);background:white;color:#142b46;padding:12px 20px;z-index:10000}.skip-link:focus{transform:none}:focus-visible{outline:3px solid #b18b40;outline-offset:5px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
