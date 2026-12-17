@@ -16,3 +16,62 @@ header{min-height:76px;padding:8px 4%;gap:20px;border-bottom:2px solid #c9ac76}.
 
 .quickways{display:grid;grid-template-columns:repeat(3,1fr);background:#0b314b;padding:0 5%}.quickways a{display:flex;justify-content:space-between;align-items:center;color:white;padding:25px 6%;font-size:clamp(16px,1.35vw,22px);font-weight:650;text-decoration:none;border-right:1px solid #ffffff47}.quickways span{color:#ffbc53;font-size:26px}.quickways a:hover,.quickways a:focus-visible{background:#005e63}.quickways a:last-child{border:0}
 @media(max-width:750px){.quickways{grid-template-columns:1fr}.quickways a{padding:10px 4%;border:0;border-bottom:1px solid #ffffff45}}
+/* Clear action controls across the site and Hub */
+header nav{gap:8px}
+header nav a,#menu,.button,.textlink,.compact-footer>a:not(.footer-symbol),.routes .route-action,.photo-services .learn,#intelligence .briefs strong,.motion-toggle{border-radius:8px;font-size:14px;font-weight:700;line-height:1.4}
+header nav a:not(.navcta),#menu{background:#f5f8fa;color:#143755;border:1px solid #d6e1e6;padding:11px 14px}
+header nav a:not(.navcta):hover,#menu:hover,.button.outline:hover{color:white;background:#075d59;border-color:#075d59}
+.button,.textlink,.compact-footer>a:not(.footer-symbol),.photo-services .learn,#intelligence .briefs strong{display:inline-flex;align-items:center;min-height:44px;padding:12px 17px}
+.actions{gap:12px}.actions .textlink,.compact-footer>a:not(.footer-symbol),.motion-toggle{border:1px solid #88a6bb;color:#fff;background:#153e5b}
+.actions .textlink:hover,.compact-footer>a:not(.footer-symbol):hover,.motion-toggle:hover{background:#fff;color:#102e47}
+.motion-toggle{padding:10px 16px;font-size:13px}
+.compact-footer p,.compact-footer small{font-size:12px}
+.photo-services .photo-card{display:flex;flex-direction:column;border-radius:14px}
+.photo-services .photo-card>div{display:flex;flex-direction:column;flex:1}
+.photo-services .learn,.routes .route-action,#intelligence .briefs strong{background:#0b615c;color:#fff;border:0;padding:12px 16px;justify-content:space-between;min-height:46px;margin-top:auto}
+.photo-services .learn{align-self:flex-start}
+.photo-services a:is(:hover,:focus-visible) .learn,.partner-route:is(:hover,:focus-visible) .route-action,#intelligence .briefs a:is(:hover,:focus-visible) strong{background:#f4ce88;color:#102e47}
+.photo-services .number{font-size:11px;color:#49616d}
+.contact-detail>a{border:1px solid #89a9b8;border-radius:10px;width:fit-content;padding:12px 18px;font:600 clamp(16px,1.4vw,20px) system-ui;overflow-wrap:anywhere}
+.contact-detail>a:hover{background:#fff;color:#102e47}
+.eyebrow{font-size:12px;color:#476374}
+@media(min-width:781px) and (max-width:1080px){header{gap:10px;padding-inline:3%}header nav a:not(.navcta),header .navcta{font-size:12px;padding:10px 8px}header nav{gap:5px}}
+@media(max-width:440px){header{gap:6px;padding-inline:4%}.brand-name{font-size:9px}#menu{font-size:12px;padding:9px}.compact-footer>a:not(.footer-symbol){font-size:12px}}
+@media(max-width:355px){header .brand-name{display:none}}
+
+/* The partners page uses the home globe inside a light network illustration. */
+#hub.hero{background:linear-gradient(112deg,#f9fcfb 19%,#e0f2f1 75%,#c9e6e9);color:#103450;position:relative;isolation:isolate;border-bottom:1px solid #cfe1e2;gap:6%;padding-block:52px}
+#hub:before{content:'';position:absolute;inset:0 0 0 41%;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='380' viewBox='0 0 500 380'%3E%3Cpath d='M0 75 110 40 270 130 385 65 500 75M0 255 110 40 158 258 270 130 340 318 385 65 500 255 340 318 158 258 0 255M110 40 158 0M340 318 158 380M385 65 340 0M340 318V380' fill='none' stroke='%2318787b' stroke-opacity='.23'/%3E%3Cg fill='%230e7f78'%3E%3Ccircle cx='110' cy='40' r='5'/%3E%3Ccircle cx='270' cy='130' r='4'/%3E%3Ccircle cx='340' cy='318' r='5'/%3E%3C/g%3E%3Cg fill='%23c38737'%3E%3Ccircle cx='385' cy='65' r='6'/%3E%3Ccircle cx='158' cy='258' r='6'/%3E%3C/g%3E%3C/svg%3E") repeat;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+#hub .eyebrow{color:#065f59;display:inline-flex;align-items:center;gap:12px}
+#hub .eyebrow:before{content:'';height:10px;width:10px;background:#08776c;border-radius:50%;box-shadow:0 0 0 5px #cde7e3}
+#hub h1{font:730 clamp(38px,3.8vw,61px)/1.1 system-ui,sans-serif;letter-spacing:-.046em}
+#hub h1 em{display:block;color:#05665e;font:italic 1.07em/1.1 Georgia,serif;letter-spacing:-.035em;margin-top:8px}
+#hub .lede,#hub .hero-small,#hub .world>p{color:#2d5366}
+#hub .hero-small span{background:#007567}
+#hub .button{background:#075f59;color:white}
+#hub .textlink,#access .textlink,#hub .motion-toggle{border:1px solid #8eafb6;background:#fff;color:#123850}
+#hub .actions a:hover,#access .textlink:hover,#hub .motion-toggle:hover{color:white;background:#102e47}
+#hub .world{max-width:445px}
+#hub .world svg{filter:drop-shadow(0 18px 22px #0f435928)}
+#hub .region{background:white;border-color:#bdd8dd;font-size:11px}
+#hub .region i{background:#007565}
+#hub .world>p{font:600 14px system-ui}
+#intelligence .briefs a{border-radius:16px;background:#f6fafb}
+#intelligence .briefs strong{align-self:flex-start}
+#partners{background:#102e47;color:white}
+#partners h2,#partners .route-intro,#partners .route-note{color:#eef6fa}
+#partners .eyebrow{color:#f3cd87}
+#partners .partner-route{border:0;border-radius:16px;color:#123650;padding:0 24px 24px}
+#partners .partner-route:after{content:'';height:140px;margin:0 -24px 25px;order:-1;background:center/cover var(--partner-photo)}
+#partners .partner-route:nth-child(1){--partner-photo:url('assets/market-access.jpg')}
+#partners .partner-route:nth-child(2){--partner-photo:url('assets/healthcare-supply-chain.jpg')}
+#partners .partner-route:nth-child(3){--partner-photo:url('assets/institutional-collaboration.jpg')}
+#partners .partner-route:before{background:#075950}
+#partners .partner-route p{font-size:15px}
+#partners .partner-route:not(:hover):not(:focus-visible) p{color:#435d70}
+#partners .partner-route h3{margin:14px 0}
+#partners .partner-route .route-purpose{margin:12px 0 22px}
+#partners .route-kicker{font-size:12px}
+#access .steps li{background:#f0f7f6;border-radius:0 0 14px 14px;padding:22px}
+@media(max-width:990px){#hub .region{font-size:9px;padding:6px}#hub h1{font-size:clamp(34px,4vw,44px)}#hub.hero{gap:25px}#hub .world{width:90%}}
+@media(max-width:780px){#hub:before{inset:48% 0 0;mask-image:linear-gradient(transparent,#000 40%)}#hub.hero{padding-block:36px}#hub .world{max-width:360px}#hub h1{font-size:clamp(31px,8.5vw,45px)}#hub .region{font-size:8px}#hub .world>p{font-size:12px}#hub .actions a{flex:auto;justify-content:center}#partners h2{font-size:34px}}
