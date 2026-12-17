@@ -1,1 +1,36 @@
-.service-detail-hero{display:grid;grid-template-columns:1.1fr 1fr;min-height:560px;background:#142b46;color:#fff}.service-detail-copy{padding:70px clamp(25px,6vw,90px)}.service-detail-copy h1{font:clamp(42px,5vw,68px)/1.1 Georgia,serif;margin:22px 0}.service-detail-copy p{line-height:1.8}.service-detail-number,.service-detail-copy .eyebrow{color:#c3a366}.service-detail-lede{font-size:21px}.service-detail-photo img{width:100%;height:100%;min-height:400px;object-fit:cover}.service-detail-content{padding:80px clamp(25px,7vw,110px);display:grid;grid-template-columns:1fr 1.2fr;gap:8vw}.service-detail-content h2{font:42px/1.2 Georgia,serif}.service-detail-content p,.service-detail-content li{line-height:1.8}.service-offer li{padding:12px 0;border-bottom:1px solid #d8dee5}.service-scope-note{font-size:13px;color:#536677;margin:28px 0}.service-detail-next{background:#142b46;color:white;padding:70px clamp(25px,7vw,110px)}.service-detail-next h2{font:36px/1.25 Georgia,serif;max-width:700px}.service-detail-next p{margin:22px 0}@media(max-width:760px){.service-detail-hero,.service-detail-content{grid-template-columns:1fr}.service-detail-photo{max-height:300px;overflow:hidden}.service-detail-content{padding-top:45px;gap:30px}}
+/* AHA service profiles */
+body.service-detail-page{font-family:system-ui,Arial,sans-serif}
+.site-header{min-height:80px;padding:8px 5%}
+.site-header .brand-logo img{height:65px;width:116px}
+.site-header .navigation{gap:10px}
+.navigation a,.service-detail-page .button,.hero-actions .text-link,.footer-websites a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-weight:650;font-size:14px;line-height:1.45;border-radius:8px;padding:11px 16px;text-decoration:none;border:1px solid #c8d8df}
+.navigation a:hover,.hero-actions .text-link:hover,.service-detail-page .button:hover,.footer-websites a:hover{color:white;background:#096860;border-color:#096860}
+.navigation .nav-contact,.service-detail-page .button-dark{background:#102e47;color:white}
+.service-detail-hero{background:#edf4f6;grid-template-columns:1.05fr 1fr;gap:5%;padding:clamp(35px,5vw,84px) max(6%,(100% - 1260px)/2);min-height:0;align-items:center;color:#113551}
+.service-detail-copy{padding:0;min-width:0}
+.service-detail-copy .eyebrow{font-size:11px;letter-spacing:.13em;color:#3a596b}
+#service-number{margin:19px 0 0;background:#d3eae5;padding:7px 12px;border-radius:5px;color:#045950!important;display:inline-block;font-size:12px;font-weight:750}
+#service-title{font:730 clamp(36px,4.2vw,66px)/1.07 system-ui,sans-serif;color:#102e47;letter-spacing:-.045em;margin:16px 0;overflow-wrap:anywhere}
+#service-lede{font-size:clamp(18px,1.5vw,23px);font-weight:600;line-height:1.42;color:#00665f;margin:16px 0}
+#service-intro,.service-detail-content p{color:#405a6b;font-size:16px;line-height:1.7}
+.hero-actions{gap:12px;margin-top:24px}
+.hero-actions .text-link{background:white;color:#13354d;border-color:#9bb2bf}
+#service-enquiry{background:#0b615a;color:white;border:0}
+#service-enquiry:hover{background:#102e47}
+.service-detail-photo{position:relative;min-height:0;max-height:none;aspect-ratio:1.12;width:100%;border-radius:24px 24px 72px 24px;box-shadow:10px 12px 0 #c6dfdd;overflow:hidden}
+.service-detail-photo img{width:100%;height:100%;object-fit:cover}
+.service-detail-content{background:white;grid-template-columns:1fr 1.25fr;gap:6%;padding:64px max(6%,(100% - 1260px)/2)}
+.service-detail-content h2,.service-detail-next h2{font:700 clamp(29px,3vw,44px)/1.15 system-ui;letter-spacing:-.035em;margin:12px 0 20px}
+.service-detail-content h2 em{color:#096860;font-style:normal}
+.service-offer{background:#f5f8f9;border:1px solid #dfe9eb;border-radius:14px;padding:clamp(20px,3vw,36px)}
+.service-offer .eyebrow,.service-detail-content .section-label{color:#10665e;font-size:12px;font-weight:750}
+.service-offer ul{padding:0;list-style:none}
+.service-offer li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #d2e0e6;line-height:1.55}
+.service-offer li:before{content:'✓';color:#00685c;font-weight:bold}
+.service-offer .service-scope-note{font-size:14px;margin:20px 0}
+.service-detail-next{padding:48px 7%;background:#102e47}
+.service-detail-next p{margin:18px 0}.service-detail-next .button-light{color:#102e47;background:#f3ce88}
+.footer-websites a{border-color:#7292a6;font-size:13px}
+a:focus-visible,button:focus-visible{outline:3px solid #d89533;outline-offset:4px}
+@media(max-width:900px){.service-detail-hero,.service-detail-content{grid-template-columns:1fr;gap:30px}.service-detail-photo{aspect-ratio:2/1;max-height:320px}.service-detail-content{padding-block:42px}.site-header .navigation a{padding:10px;font-size:13px}.site-header .navigation{gap:6px}}
+@media(max-width:520px){.hero-actions a{width:100%}.service-detail-photo{box-shadow:5px 6px 0 #c6dfdd}.service-detail-copy .eyebrow{letter-spacing:.08em}}
