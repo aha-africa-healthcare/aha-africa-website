@@ -7,7 +7,7 @@ set('service-number', `${item.number} / SERVICE`); set('service-title',item.titl
 document.title = `${item.title} | AHA Africa Healthcare Consulting`;
 const image=document.getElementById('service-image'); image.src=item.image; image.alt=`Photograph illustrating ${item.title}`;
 const list=document.getElementById('service-list'); item.items.forEach(text=>{const li=document.createElement('li');li.textContent=text;list.appendChild(li);});
-const subject=encodeURIComponent(`AHA enquiry — ${item.title}`); const body=encodeURIComponent(`Hello AHA,\n\nI would like to discuss ${item.title}.\n\nOrganisation: \nCountry/market: \nWhat we are looking to achieve: \n\nThank you.`); const href=`mailto:info@aha.healthcare?subject=${subject}&body=${body}`;
+const href='connect.html?route=africa&service='+encodeURIComponent(item.title);
 document.querySelectorAll('#service-enquiry,#service-enquiry-bottom').forEach(a=>a.href=href);
 const year=document.getElementById('year'); if(year) year.textContent=new Date().getFullYear();
 const toggle=document.querySelector('.menu-toggle'), nav=document.querySelector('.navigation'); if(toggle&&nav) toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open);});
