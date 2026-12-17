@@ -1,1 +1,38 @@
-.discovery-header{display:flex;align-items:center;justify-content:space-between;padding:18px clamp(22px,6vw,90px);background:#fff}.discovery-header img{width:170px;max-height:64px;object-fit:contain}.discovery-header nav{display:flex;gap:24px;flex-wrap:wrap}.discovery-header nav a,.discovery-footer a{color:#24425e;text-decoration:none;font-size:12px;font-weight:700}.discovery-hero{padding:90px clamp(26px,10vw,150px);background:linear-gradient(120deg,#102e4d,#14557a);color:#fff}.discovery-hero .eyebrow{color:#d7b36e;letter-spacing:.16em;font-size:11px}.discovery-hero h1{font:clamp(44px,7vw,76px)/1.05 Georgia,serif;margin:18px 0}.discovery-hero>p:last-child{max-width:720px;line-height:1.8;color:#d9e5ef;font-size:17px}.discovery-content{display:grid;grid-template-columns:1.2fr .8fr;gap:8vw;padding:80px clamp(26px,10vw,150px);background:#f5f4ef}.discovery-content>div article{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:24px 0;border-bottom:1px solid #d9e0e2}.discovery-content article>span{color:#13815f;font-size:12px;font-weight:800}.discovery-content h2{font:26px Georgia,serif;color:#163552;margin:0 0 10px}.discovery-content article p,.discovery-content aside p{color:#617488;line-height:1.8;margin:0}.discovery-content aside{align-self:start;background:#fff;padding:34px;border:1px solid #e1e6e8}.discovery-content aside h2{font-size:28px}.discovery-cta{display:inline-block;margin:24px 0 18px;background:#087c60;color:white;text-decoration:none;padding:14px 20px;font-size:12px;font-weight:800}.discovery-content aside .discovery-note{border-top:1px solid #e5e9eb;padding-top:16px;font-size:11px}.discovery-footer{display:flex;gap:26px;flex-wrap:wrap;padding:24px clamp(26px,10vw,150px);background:#0b2946;color:#dbe7ef;font-size:11px}.discovery-footer a{color:#dbe7ef}.aha-quick-support{position:fixed;right:22px;bottom:22px;z-index:9999;display:flex;align-items:center;gap:10px;padding:11px 16px 11px 12px;border-radius:40px;background:#14845e;color:white;text-decoration:none;box-shadow:0 8px 28px #001b2c55}.aha-quick-support .support-icon{width:34px;height:34px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:25px;line-height:1}.aha-quick-support .support-label{display:flex;flex-direction:column}.aha-quick-support strong{font-size:12px}.aha-quick-support small{font-size:10px;opacity:.9}.aha-quick-support:hover{transform:translateY(-2px)}@media(max-width:760px){.discovery-header{align-items:flex-start;gap:14px;flex-direction:column}.discovery-content{grid-template-columns:1fr;padding-top:48px;padding-bottom:48px}.discovery-hero{padding-top:60px;padding-bottom:60px}}
+/* AHA research and opportunity briefs */
+body{background:#f6f5f0;color:#153651;font:16px/1.6 "DM Sans",system-ui,sans-serif}
+.skip-link{position:fixed;left:1rem;top:1rem;transform:translateY(-180%);z-index:20;background:white;padding:12px 18px}
+.skip-link:focus{transform:none}
+a:focus-visible{outline:3px solid #e29b34;outline-offset:4px}
+.discovery-header,.discovery-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 7%;background:white}
+.discovery-header img{width:128px;height:68px;object-fit:contain;display:block}
+.discovery-header nav{display:flex;gap:10px}
+nav a,.discovery-footer a,.discovery-cta{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:11px 17px;border-radius:8px;font-size:14px;font-weight:700;line-height:1.45;min-height:44px}
+nav a{border:1px solid #aec5d1;color:#163750;background:#f6fafb}
+nav a:first-child:before{content:'←';margin-right:8px}
+nav a:hover,.discovery-footer a:hover{background:#10655f;color:white}
+.discovery-hero{position:relative;isolation:isolate;padding:clamp(44px,5vw,84px) max(7%,(100% - 1220px)/2);background:#102e47;color:white;overflow:hidden}
+.discovery-hero:before{content:'';position:absolute;inset:0 0 0 49%;background:linear-gradient(90deg,#102e47 0%,#102e4777 50%,#102e4722),url('assets/market-intelligence.jpg') center/cover;z-index:-1}
+.discovery-hero:has(+ section .discovery-cta[href*="Selected"]):before{background-image:linear-gradient(90deg,#102e47,#102e4777 50%,#102e4722),url('assets/healthcare-supply-chain.jpg')}
+#level-eyebrow{display:flex;gap:14px;align-items:center;color:#ffda90;font-size:13px;font-weight:800;letter-spacing:.14em;margin:0}
+#level-eyebrow:before{content:'';width:38px;height:2px;background:currentColor}
+#level-title{font:normal clamp(40px,5.3vw,78px)/1.06 Georgia,serif;color:#fff;letter-spacing:-.04em;margin:20px 0;max-width:57%}
+#level-intro{font-size:clamp(16px,1.3vw,20px);color:#eaf5fa;max-width:51%;margin:0;line-height:1.65}
+.discovery-content{width:min(86%,1220px);margin:clamp(32px,5vw,80px) auto;display:grid;grid-template-columns:1.4fr 1fr;gap:6%}
+#level-items article{display:flex;gap:20px;padding:22px 0;border-bottom:1px solid #cdd9dd}
+#level-items article:first-child{padding-top:0}
+#level-items article>span{display:grid;place-items:center;flex:none;width:40px;height:40px;color:#075b54;background:#d9ede7;border-radius:50%;font-weight:750;font-size:14px}
+.discovery-content h2{margin:0 0 9px;font:normal clamp(25px,2vw,32px)/1.2 Georgia,serif;letter-spacing:-.02em;color:#10324c}
+.discovery-content p{color:#405b70;margin:0}
+.discovery-content aside{background:white;border-radius:14px;align-self:start;padding:clamp(22px,3vw,40px);box-shadow:0 10px 32px #12354f0c;border-top:4px solid #08786d}
+.discovery-cta{width:100%;margin:22px 0;color:#fff;background:#06655e;padding:15px;text-align:center}
+.discovery-cta:hover{background:#103450}
+.discovery-content .discovery-note{font-size:14px;border-top:1px solid #d5e0e4;padding-top:18px}
+.discovery-footer{justify-content:flex-start;background:#102e47;color:white;flex-wrap:wrap;font-size:13px;padding-block:22px}
+.discovery-footer span{margin-right:auto}.discovery-footer a{border:1px solid #8198a8}
+@media(max-width:780px){
+.discovery-content{grid-template-columns:1fr;gap:28px}.discovery-header{padding:9px 4%;gap:6px}.discovery-header img{width:82px;height:55px}
+.discovery-header nav{gap:5px}.discovery-header nav a{font-size:12px;padding:9px;text-align:center}
+#level-title,#level-intro{max-width:100%}.discovery-hero:before{inset:0;opacity:.22}
+#level-items article{gap:12px}.discovery-footer a{font-size:12px;padding:10px}
+}
+@media(max-width:370px){.discovery-header{flex-direction:column}.discovery-header nav{width:100%}.discovery-header nav a{flex:1}}
